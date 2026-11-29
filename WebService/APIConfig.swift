@@ -7,5 +7,5 @@
 import Foundation
 
 struct APIConfig{
-    static let baseURL = "http://192.168.1.18:5267/api"
+    static let baseURL = "http://172.25.16.229:5267/api"
 }

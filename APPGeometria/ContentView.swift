@@ -8,8 +8,14 @@
 import SwiftUI
 
 struct ContentView: View {
+    @ObservedObject private var session = UserSession.shared
+
     var body: some View {
-        Login()
+        if session.estaAutenticado {
+            VentanaInicio()
+        } else {
+            Login()
+        }
     }
 }
 

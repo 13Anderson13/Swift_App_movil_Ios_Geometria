@@ -7,7 +7,7 @@
 
 import Foundation
 
-nonisolated struct vNivelesMatch : Decodable, Sendable, Identifiable{
+nonisolated struct vNiveles : Decodable, Sendable, Identifiable{
     var id : Int {id_nivel}
     let id_nivel : Int
     let numero_nivel : Int

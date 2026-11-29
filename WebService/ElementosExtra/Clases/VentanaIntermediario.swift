@@ -25,6 +25,15 @@ struct VentanaIntermediario {
         case "VentanaMatchShadow" :
             VentanaMatchShadow(IdMinijuego: IdMinijuego)
             
+        case "VentanaCazalados" :
+            VentanaCazalados(IdMinijuego: IdMinijuego)
+            
+        case "VentanaAreaAngulo" :
+            VentanaAreaAngulo(IdMinijuego: IdMinijuego)
+        
+        case "VentanaTrianguloAngulos" :
+            VentanaTrianguloAngulos(IdMinijuego: IdMinijuego)
+            
         default:
             VentanaDefault()
         }

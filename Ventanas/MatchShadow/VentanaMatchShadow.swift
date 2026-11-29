@@ -135,7 +135,7 @@ struct VentanaMatchShadow : View{
                 
                 /*===================Boton para empezar el selector de minijuegos ===================*/
                 
-                NavigationLink(destination: SelectorNivelMatch(IdMinijuego: IdMinijuego)) {
+                NavigationLink(destination: SelectorNivel(IdMinijuego: IdMinijuego, tipoVentana: "VentanaMatchShadow")) {
                     HStack(spacing: 16) {
                         VStack(alignment: .center, spacing: 4) {
                             HStack {

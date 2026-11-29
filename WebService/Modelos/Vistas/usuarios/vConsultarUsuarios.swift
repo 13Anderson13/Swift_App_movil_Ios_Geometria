@@ -6,7 +6,7 @@
 //
 import Foundation
 
-nonisolated struct vConsultarUsuarios: Decodable, Sendable{
+nonisolated struct vConsultarUsuarios: Codable, Sendable {
     let id_usuarios : Int
     let login : String
     let password : String?
